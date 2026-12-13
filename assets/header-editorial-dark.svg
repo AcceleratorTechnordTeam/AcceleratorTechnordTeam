@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-  <rect width="1200" height="340" rx="12" fill="#161512"/>
-  <text x="80" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#c9a86a">ACCELERATOR · LYON</text>
-  <text x="76" y="178" font-family="Georgia, 'Times New Roman', Times, serif" font-size="76" fill="#ece8df">Technord Team Lyon</text>
-  <rect x="80" y="212" width="56" height="2" fill="#ece8df"/>
-  <text x="80" y="262" font-family="Georgia, 'Times New Roman', Times, serif" font-size="26" font-style="italic" fill="#a39e93">Projets web et outils de développement</text>
-  <text x="1120" y="290" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="20" fill="#c9a86a">Lyon, France</text>
-</svg>
