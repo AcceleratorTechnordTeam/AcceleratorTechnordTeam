@@ -2,7 +2,6 @@
   <rect width="1200" height="280" fill="#ffffff"/>
   <rect x="10" y="10" width="1180" height="260" fill="none" stroke="#111111" stroke-width="2"/>
   <line x1="10" y1="60" x2="1190" y2="60" stroke="#111111" stroke-width="2"/>
-  <text x="40" y="43" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="18" letter-spacing="3" fill="#111111">DATASHEET</text>
   <text x="1160" y="43" text-anchor="end" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="18" letter-spacing="2" fill="#57606a">LYON · REV. 2026-12</text>
   <text x="38" y="158" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="56" font-weight="bold" fill="#111111">TECHNORD-TEAM-LYON</text>
   <text x="40" y="210" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#57606a">Projets web et outils de développement</text>
