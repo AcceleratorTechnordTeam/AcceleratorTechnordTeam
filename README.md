@@ -13,3 +13,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CrewAI-1f1f1f?style=flat-square&logo=crewai&logoColor=ededed"><img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-eaeaea?style=flat-square&logo=crewai&logoColor=171717"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LangChain-1f1f1f?style=flat-square&logo=langchain&logoColor=ededed"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-eaeaea?style=flat-square&logo=langchain&logoColor=171717"></picture>
 </p>
+
+<p align="center">
+  <a href="https://acceleratortechnordteam.github.io/configurer-claude-code/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Configurer_Claude_Code-%E2%86%92-ededed?style=for-the-badge&labelColor=1f1f1f&logo=claude&logoColor=ededed"><img alt="Configurer Claude Code" src="https://img.shields.io/badge/Configurer_Claude_Code-%E2%86%92-171717?style=for-the-badge&labelColor=eaeaea&logo=claude&logoColor=171717"></picture></a>
+</p>
