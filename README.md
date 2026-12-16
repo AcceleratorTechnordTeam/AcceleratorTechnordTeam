@@ -16,4 +16,6 @@
 
 <p align="center">
   <a href="https://acceleratortechnordteam.github.io/configurer-claude-code/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Configurer_Claude_Code-%E2%86%92-ededed?style=for-the-badge&labelColor=1f1f1f&logo=claude&logoColor=ededed"><img alt="Configurer Claude Code" src="https://img.shields.io/badge/Configurer_Claude_Code-%E2%86%92-171717?style=for-the-badge&labelColor=eaeaea&logo=claude&logoColor=171717"></picture></a>
+  <br>
+  <a href="https://acceleratortechnordteam.github.io/fiche-double-soumission/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Double_soumission_de_formulaire-%E2%86%92-ededed?style=for-the-badge&labelColor=1f1f1f&logo=html5&logoColor=ededed"><img alt="Double soumission de formulaire" src="https://img.shields.io/badge/Double_soumission_de_formulaire-%E2%86%92-171717?style=for-the-badge&labelColor=eaeaea&logo=html5&logoColor=171717"></picture></a>
 </p>
